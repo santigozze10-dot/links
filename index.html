@@ -1,0 +1,11 @@
+import math
+while True:
+    m, d, n= input().split()
+    m= int(m)
+    d= int(d)
+    n= int(n)
+    if m == 0 and d == 0 and n == 0:
+        break
+    calcular = m * d // math.gcd(m, d)
+    resultado = n // calcular
+    print(resultado)
